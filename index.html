@@ -63,15 +63,15 @@
             </p>
             
             <!-- Dynamic Event Detail Cards -->
-            <div class="pt-10 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto text-sm font-display font-bold uppercase tracking-wider">
+            <div class="pt-10 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto text-sm font-display font-bold uppercase tracking-wider">
                 <div class="bg-white text-uandiDark border-2 border-uandiDark shadow-[4px_4px_0px_0px_rgba(227,30,36,1)] p-5 rounded-xl transform hover:-translate-y-1 transition duration-200">
                     <span class="text-2xl block mb-1">📅</span> July 19th, 2026
                 </div>
                 <div class="bg-white text-uandiDark border-2 border-uandiDark shadow-[4px_4px_0px_0px_rgba(26,26,26,1)] p-5 rounded-xl transform hover:-translate-y-1 transition duration-200">
-                    <span class="text-2xl block mb-1">🕒</span> 3:00 PM - 8:00 PM
+                    <span class="text-2xl block mb-1">🕒</span> 10:15 AM - 1:30 PM
                 </div>
-                <div class="bg-white text-uandiDark border-2 border-uandiDark shadow-[4px_4px_0px_0px_rgba(227,30,36,1)] p-5 rounded-xl transform hover:-translate-y-1 transition duration-200">
-                    <span class="text-2xl block mb-1">📍</span> Main Chapter Venue
+                <div class="bg-white text-uandiDark border-2 border-uandiDark shadow-[4px_4px_0px_0px_rgba(227,30,36,1)] p-5 rounded-xl transform hover:-translate-y-1 transition duration-200 md:col-span-1 col-span-1">
+                    <span class="text-2xl block mb-1">📍</span> 208-210 Astha Corporate Capital, Nr. VIP Plaza, VIP Rd, Vesu, Surat
                 </div>
             </div>
         </div>
@@ -108,61 +108,57 @@
     </section>
 
     <!-- Itinerary & What to Pack Split Grid -->
-    <section class="bg-uandiDark text-white py-24 px-6 relative overflow-hidden">
-        <div class="absolute top-1/2 left-0 w-64 h-64 bg-uandiRed/10 rounded-full blur-3xl -translate-y-1/2"></div>
+    <section class="max-w-5xl mx-auto grid md:grid-cols-5 gap-12 py-24 px-6">
         
-        <div class="max-w-5xl mx-auto grid md:grid-cols-5 gap-12 relative z-10">
+        <!-- Interactive Playful Timeline (Left 3 Columns) -->
+        <div class="md:col-span-3 space-y-8">
+            <h3 class="font-display font-extrabold text-3xl uppercase tracking-tight mb-8 inline-block border-b-4 border-uandiRed pb-2">
+                ⚡ The Game Plan
+            </h3>
             
-            <!-- Interactive Playful Timeline (Left 3 Columns) -->
-            <div class="md:col-span-3 space-y-8">
-                <h3 class="font-display font-extrabold text-3xl uppercase tracking-tight mb-8 inline-block border-b-4 border-uandiRed pb-2">
-                    ⚡ The Game Plan
-                </h3>
-                
-                <div class="space-y-6 border-l-2 border-dashed border-uandiRed pl-6 ml-4">
-                    <div class="relative group">
-                        <div class="absolute -left-[35px] top-1 bg-uandiRed w-4 h-4 rounded-full border-4 border-uandiDark group-hover:scale-125 transition duration-200"></div>
-                        <span class="font-display font-bold text-sm text-uandiYellow uppercase tracking-wider block">03:00 PM</span>
-                        <h4 class="font-display font-bold text-xl text-white mt-0.5">Welcome & High-Energy Mixer</h4>
-                        <p class="text-slate-400 text-sm mt-1">Check-in, grab your official custom kit, and shake off the formal corporate vibes with quick mixers.</p>
-                    </div>
+            <div class="space-y-6 border-l-2 border-dashed border-uandiRed pl-6 ml-4">
+                <div class="relative group">
+                    <div class="absolute -left-[35px] top-1 bg-uandiRed w-4 h-4 rounded-full border-4 border-[#F8F9FA] group-hover:scale-125 transition duration-200"></div>
+                    <span class="font-display font-bold text-sm text-uandiRed uppercase tracking-wider block">10:15 AM</span>
+                    <h4 class="font-display font-bold text-xl text-uandiDark mt-0.5">Welcome & Hype Huddle</h4>
+                    <p class="text-slate-500 text-sm mt-1">Check-in, grab your seat, and shake off the early morning vibes with high-impact introductory mixers.</p>
+                </div>
 
-                    <div class="relative group">
-                        <div class="absolute -left-[35px] top-1 bg-white w-4 h-4 rounded-full border-4 border-uandiDark group-hover:scale-125 transition duration-200"></div>
-                        <span class="font-display font-bold text-sm text-uandiYellow uppercase tracking-wider block">04:30 PM</span>
-                        <h4 class="font-display font-bold text-xl text-white mt-0.5">Vision Blueprint & Academic Targets</h4>
-                        <p class="text-slate-400 text-sm mt-1">Gather around for the strategic roadmap. This is where we blueprint our real impact goals for the incoming cohort.</p>
-                    </div>
+                <div class="relative group">
+                    <div class="absolute -left-[35px] top-1 bg-uandiDark w-4 h-4 rounded-full border-4 border-[#F8F9FA] group-hover:scale-125 transition duration-200"></div>
+                    <span class="font-display font-bold text-sm text-uandiRed uppercase tracking-wider block">11:00 AM</span>
+                    <h4 class="font-display font-bold text-xl text-uandiDark mt-0.5">Vision Blueprint & Academic Targets</h4>
+                    <p class="text-slate-500 text-sm mt-1">Gather around for the strategic roadmap. This is where we blueprint our real impact goals for the incoming teaching year.</p>
+                </div>
 
-                    <div class="relative group">
-                        <div class="absolute -left-[35px] top-1 bg-uandiRed w-4 h-4 rounded-full border-4 border-uandiDark group-hover:scale-125 transition duration-200"></div>
-                        <span class="font-display font-bold text-sm text-uandiYellow uppercase tracking-wider block">06:30 PM</span>
-                        <h4 class="font-display font-bold text-xl text-white mt-0.5">High-Tea & Team Jam Session</h4>
-                        <p class="text-slate-400 text-sm mt-1">Good food, live conversations, and matching faces across teams. Time to unwind and swap ideas.</p>
-                    </div>
+                <div class="relative group">
+                    <div class="absolute -left-[35px] top-1 bg-uandiRed w-4 h-4 rounded-full border-4 border-[#F8F9FA] group-hover:scale-125 transition duration-200"></div>
+                    <span class="font-display font-bold text-sm text-uandiRed uppercase tracking-wider block">12:30 PM</span>
+                    <h4 class="font-display font-bold text-xl text-uandiDark mt-0.5">Food, Conversations & Jam Session</h4>
+                    <p class="text-slate-500 text-sm mt-1">Time to fill up on good food! Connect directly across teams, share classroom insights, and swap ideas before wrapping up.</p>
                 </div>
             </div>
+        </div>
 
-            <!-- What to Pack Card (Right 2 Columns) -->
-            <div class="md:col-span-2 bg-white text-uandiDark p-8 rounded-2xl border-2 border-uandiDark shadow-[8px_8px_0px_0px_rgba(255,222,77,1)] relative self-start transform md:rotate-1">
-                <h3 class="font-display font-extrabold text-2xl uppercase tracking-tight mb-6 flex items-center gap-2">
-                    🎒 Checklist
-                </h3>
-                <ul class="space-y-4 font-semibold text-sm text-slate-700">
-                    <li class="flex items-start gap-3 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                        <span class="text-base">🔥</span> <span>Unmatched energy to set the baseline for the kids.</span>
-                    </li>
-                    <li class="flex items-start gap-3 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                        <span class="text-base">🥤</span> <span>Your trusty reusable personal water bottle.</span>
-                    </li>
-                    <li class="flex items-start gap-3 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                        <span class="text-base">👟</span> <span>Comfortable footwear (we'll be on our feet moving!).</span>
-                    </li>
-                    <li class="flex items-start gap-3 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                        <span class="text-base">💡</span> <span>Fresh, uninhibited ideas for the new academic cycle.</span>
-                    </li>
-                </ul>
-            </div>
+        <!-- What to Pack Card (Right 2 Columns) -->
+        <div class="md:col-span-2 bg-uandiDark text-white p-8 rounded-2xl border-2 border-uandiDark shadow-[8px_8px_0px_0px_rgba(255,222,77,1)] relative self-start transform md:rotate-1">
+            <h3 class="font-display font-extrabold text-2xl uppercase tracking-tight mb-6 flex items-center gap-2">
+                🎒 Checklist
+            </h3>
+            <ul class="space-y-4 font-semibold text-sm text-slate-300">
+                <li class="flex items-start gap-3 bg-neutral-900 p-2.5 rounded-lg border border-neutral-800">
+                    <span class="text-base">🔥</span> <span>Unmatched energy to set the baseline for the kids.</span>
+                </li>
+                <li class="flex items-start gap-3 bg-neutral-900 p-2.5 rounded-lg border border-neutral-800">
+                    <span class="text-base">🥤</span> <span>Your trusty reusable personal water bottle.</span>
+                </li>
+                <li class="flex items-start gap-3 bg-neutral-900 p-2.5 rounded-lg border border-neutral-800">
+                    <span class="text-base">👟</span> <span>Comfortable footwear (we'll be on our feet moving!).</span>
+                </li>
+                <li class="flex items-start gap-3 bg-neutral-900 p-2.5 rounded-lg border border-neutral-800">
+                    <span class="text-base">💡</span> <span>Fresh, uninhibited ideas for the new academic cycle.</span>
+                </li>
+            </ul>
         </div>
     </section>
 
@@ -188,19 +184,34 @@
                     <input type="tel" id="userPhone" required class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-uandiRed focus:bg-white focus:outline-none font-medium text-sm transition" placeholder="10-digit primary contact">
                 </div>
 
+                <!-- Food Preference Toggle Element -->
+                <div>
+                    <label class="block text-xs font-display font-bold uppercase tracking-wider text-slate-700 mb-3">Food Preference</label>
+                    <div class="grid grid-cols-2 gap-4">
+                        <label class="flex items-center justify-center gap-2 p-3 bg-slate-50 border-2 border-slate-200 rounded-xl cursor-pointer hover:bg-slate-100 font-semibold text-sm transition group">
+                            <input type="radio" name="foodPreference" value="Regular" checked class="w-4 h-4 text-uandiRed focus:ring-uandiRed border-slate-300">
+                            <span class="text-slate-700">Regular</span>
+                        </label>
+                        <label class="flex items-center justify-center gap-2 p-3 bg-slate-50 border-2 border-slate-200 rounded-xl cursor-pointer hover:bg-slate-100 font-semibold text-sm transition group">
+                            <input type="radio" name="foodPreference" value="Jain" class="w-4 h-4 text-uandiRed focus:ring-uandiRed border-slate-300">
+                            <span class="text-slate-700">Jain</span>
+                        </label>
+                    </div>
+                </div>
+
                 <!-- Childhood Challenge Container -->
                 <div class="bg-uandiRed/5 p-5 rounded-2xl border-2 border-dashed border-uandiRed/30 relative overflow-hidden">
                     <label class="block text-xs font-display font-bold uppercase tracking-wider text-uandiRed mb-1">
-                        👶 The Childhood Picture Flashback!
+                        👶 Snapshot Upload
                     </label>
                     <p class="text-xs text-slate-600 mb-4 leading-relaxed">
-                        Upload a photo of yourself from back in the day. We are setting up an interactive blind identity-matching game for the icebreaker session. Don't skip this!
+                        Please provide a clear childhood photograph of yourself before submitting the registration form.
                     </p>
                     <input type="file" id="userPhoto" accept="image/*" required class="w-full text-xs text-slate-500 file:mr-4 file:py-2.5 file:px-5 file:rounded-xl file:border-2 file:border-uandiDark file:text-xs file:font-bold file:bg-white file:text-uandiDark hover:file:bg-uandiDark hover:file:text-white transition duration-200 cursor-pointer">
                 </div>
 
                 <!-- Neubrutalism Dynamic Button Structure -->
-                <button type="submit" id="submitBtn" class="w-full py-4.5 bg-uandiRed hover:bg-uandiDark text-white font-display font-bold uppercase text-sm tracking-widest rounded-xl shadow-[4px_4px_0px_0px_rgba(26,26,26,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 border-2 border-uandiDark transition-all duration-200 py-4">
+                <button type="submit" id="submitBtn" class="w-full bg-uandiRed hover:bg-uandiDark text-white font-display font-bold uppercase text-sm tracking-widest rounded-xl shadow-[4px_4px_0px_0px_rgba(26,26,26,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 border-2 border-uandiDark transition-all duration-200 py-4">
                     Count Me In! ⚡
                 </button>
             </form>
@@ -220,7 +231,7 @@
 
     <!-- Bottom Footer Layout Block -->
     <footer class="bg-uandiDark text-slate-500 text-center py-10 text-xs font-display font-bold uppercase tracking-widest border-t border-neutral-900">
-        &copy; 2026 U&I Trust. Together, we are the change.
+        &copy; In collaboration with U&I. Together, we are the change.
     </footer>
 
     <!-- Form Processing Pipelines -->
@@ -239,6 +250,7 @@
             btn.innerText = "SECURING YOUR SPOT...";
 
             const file = fileInput.files[0];
+            const foodPref = document.querySelector('input[name="foodPreference"]:checked').value;
             
             const toBase64 = file => new Promise((resolve, reject) => {
                 const reader = new FileReader();
@@ -253,6 +265,7 @@
                 const payload = {
                     name: document.getElementById('userName').value,
                     phone: document.getElementById('userPhone').value,
+                    food: foodPref,
                     imageRaw: base64Raw,
                     imageName: `${Date.now()}_${file.name}`
                 };
